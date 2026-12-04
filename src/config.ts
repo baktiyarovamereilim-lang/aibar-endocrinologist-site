@@ -2,8 +2,8 @@
 export const siteConfig = {
   doctorName: 'Айбар Теміржанов',
   role: 'Врач-эндокринолог',
-  whatsappNumber: 'https://wa.me/77072123777', 
-  instagramUrl: 'https://www.instagram.com/aibar_temirzhanovich', 
+  whatsappNumber: '77072123777', 
+  instagramUrl: 'aibar_temirzhanovich', 
   email: '',
   location: '',
   biography: 'Айбар Темірбекұлы — врач-эндокринолог. Его профессиональный путь включает 10 лет медицинского образования и дополнительно 3 года обучения по специализации «Эндокринология». В работе особое внимание уделяется индивидуальным особенностям человека, образу жизни и ответственному отношению к здоровью.',
