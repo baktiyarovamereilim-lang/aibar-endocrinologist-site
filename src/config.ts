@@ -1,6 +1,6 @@
 /** Все данные, которые нужно будет заменить перед публикацией, находятся здесь. */
 export const siteConfig = {
-  doctorName: 'Айбар Теміржанов',
+  doctorName: 'Айбар Қонақбайұлы',
   role: 'Врач-эндокринолог',
   whatsappNumber: '77072123777', 
   instagramUrl: 'aibar_temirzhanovich', 
